@@ -1,0 +1,1364 @@
+{
+"V": [
+[
+{
+"count": 2,
+"name": "Wolf",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Owlbear",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Giant Ape",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Roc",
+"profile": null
+}
+]
+],
+"A1": [
+[],
+[],
+[],
+[]
+],
+"A1a": [
+[],
+[],
+[],
+[]
+],
+"A1b": [
+[
+{
+"count": 1,
+"name": "Zombie",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Zombie",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Wight",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Wight",
+"profile": null
+}
+]
+],
+"A1c": [
+[],
+[],
+[],
+[]
+],
+"A2": [
+[
+{
+"count": 2,
+"name": "Ogre",
+"profile": null
+},
+{
+"count": 1,
+"name": "Gray Ooze",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Troll",
+"profile": null
+},
+{
+"count": 1,
+"name": "Ochre Jelly",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Troll",
+"profile": null
+},
+{
+"count": 2,
+"name": "Black Pudding",
+"profile": null
+}
+],
+[
+{
+"count": 6,
+"name": "Troll",
+"profile": null
+}
+]
+],
+"A3": [
+[],
+[],
+[],
+[]
+],
+"A4": [
+[],
+[],
+[],
+[]
+],
+"A5": [
+[],
+[],
+[],
+[]
+],
+"B1": [
+[],
+[],
+[],
+[]
+],
+"B2": [
+[
+{
+"count": 1,
+"name": "Gray Ooze",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Water Elemental",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Water Elemental",
+"profile": null
+}
+],
+[
+{
+"count": 3,
+"name": "Water Elemental",
+"profile": null
+}
+]
+],
+"B3": [
+[
+{
+"count": 2,
+"name": "Animated Armor",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Flesh Golem",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Flesh Golem",
+"profile": null
+}
+],
+[
+{
+"count": 5,
+"name": "Flesh Golem",
+"profile": null
+}
+]
+],
+"B4": [
+[
+{
+"count": 1,
+"name": "Giant Spider",
+"profile": null
+},
+{
+"count": 1,
+"name": "Wolf",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Basilisk",
+"profile": null
+},
+{
+"count": 1,
+"name": "Ettin",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Roper",
+"profile": null
+},
+{
+"count": 1,
+"name": "Umber Hulk",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Roper",
+"profile": null
+},
+{
+"count": 1,
+"name": "Umber Hulk",
+"profile": null
+}
+]
+],
+"B4a": [
+[],
+[],
+[],
+[]
+],
+"B5": [
+[
+{
+"count": 2,
+"name": "Flying Sword",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Flying Sword",
+"profile": null
+}
+],
+[
+{
+"count": 6,
+"name": "Flying Sword",
+"profile": null
+}
+],
+[
+{
+"count": 8,
+"name": "Flying Sword",
+"profile": null
+}
+]
+],
+"C1": [
+[
+{
+"count": 2,
+"name": "Shadow",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Specter",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Wraith",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Wraith",
+"profile": null
+},
+{
+"count": 2,
+"name": "Specter",
+"profile": null
+}
+]
+],
+"C2": [
+[],
+[],
+[],
+[]
+],
+"C3": [
+[],
+[],
+[],
+[]
+],
+"C4": [
+[
+{
+"count": 1,
+"name": "Swarm Of Rats",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Otyugh",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Otyugh",
+"profile": null
+}
+],
+[
+{
+"count": 3,
+"name": "Otyugh",
+"profile": null
+}
+]
+],
+"C5": [
+[],
+[],
+[],
+[]
+],
+"C6": [
+[
+{
+"count": 2,
+"name": "Thorn plant",
+"profile": 1
+}
+],
+[
+{
+"count": 3,
+"name": "Thorn plant",
+"profile": 2
+}
+],
+[
+{
+"count": 3,
+"name": "Thorn plant",
+"profile": 3
+}
+],
+[
+{
+"count": 3,
+"name": "Thorn plant",
+"profile": 4
+}
+]
+],
+"C6a": [
+[
+{
+"count": 1,
+"name": "Cube",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Cube",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Cube",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Cube",
+"profile": 4
+}
+]
+],
+"C7": [
+[],
+[],
+[],
+[]
+],
+"C8": [
+[],
+[],
+[],
+[]
+],
+"C9": [
+[
+{
+"count": 1,
+"name": "Swarm Of Insects",
+"profile": null
+},
+{
+"count": 1,
+"name": "Erthane",
+"profile": 1
+}
+],
+[
+{
+"count": 2,
+"name": "Swarm Of Insects",
+"profile": null
+},
+{
+"count": 1,
+"name": "Erthane",
+"profile": 2
+}
+],
+[
+{
+"count": 3,
+"name": "Swarm Of Insects",
+"profile": null
+},
+{
+"count": 1,
+"name": "Erthane",
+"profile": 3
+}
+],
+[
+{
+"count": 4,
+"name": "Swarm Of Insects",
+"profile": null
+},
+{
+"count": 1,
+"name": "Erthane",
+"profile": 4
+}
+]
+],
+"D1": [
+[
+{
+"count": 1,
+"name": "Daergul",
+"profile": 1
+},
+{
+"count": 1,
+"name": "Yquis",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Daergul",
+"profile": 2
+},
+{
+"count": 1,
+"name": "Yquis",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Daergul",
+"profile": 3
+},
+{
+"count": 1,
+"name": "Yquis",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Daergul",
+"profile": 4
+},
+{
+"count": 1,
+"name": "Yquis",
+"profile": 4
+}
+]
+],
+"D2": [
+[
+{
+"count": 1,
+"name": "Mirror sentinel",
+"profile": 1
+},
+{
+"count": 1,
+"name": "Manticore",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Mirror sentinel",
+"profile": 2
+},
+{
+"count": 2,
+"name": "Manticore",
+"profile": 2
+}
+],
+[
+{
+"count": 2,
+"name": "Mirror sentinel",
+"profile": 3
+},
+{
+"count": 3,
+"name": "Manticore",
+"profile": 2
+}
+],
+[
+{
+"count": 2,
+"name": "Mirror sentinel",
+"profile": 4
+},
+{
+"count": 4,
+"name": "Manticore",
+"profile": 3
+}
+]
+],
+"D3": [
+[
+{
+"count": 2,
+"name": "Skeleton",
+"profile": null
+}
+],
+[
+{
+"count": 3,
+"name": "Skeleton",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Ogre skeleton",
+"profile": 2
+}
+],
+[
+{
+"count": 5,
+"name": "Ogre skeleton",
+"profile": 3
+}
+]
+],
+"D4": [
+[],
+[],
+[],
+[]
+],
+"D5": [
+[],
+[],
+[],
+[]
+],
+"D6": [
+[],
+[],
+[],
+[]
+],
+"D6a": [
+[
+{
+"count": 1,
+"name": "Iron sentinel",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Iron sentinel",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Iron sentinel",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Iron sentinel",
+"profile": 4
+}
+]
+],
+"D7": [
+[
+{
+"count": 1,
+"name": "Flying Snake",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Flying Snake",
+"profile": null
+}
+],
+[
+{
+"count": 3,
+"name": "Winged snake",
+"profile": 2
+}
+],
+[
+{
+"count": 4,
+"name": "Winged snake",
+"profile": 3
+}
+]
+],
+"D8": [
+[],
+[],
+[],
+[]
+],
+"D9": [
+[],
+[],
+[],
+[]
+],
+"E1": [
+[],
+[],
+[],
+[]
+],
+"E1a": [
+[
+{
+"count": 1,
+"name": "Tarrana",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Tarrana",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Tarrana",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Tarrana",
+"profile": 4
+}
+]
+],
+"E1b": [
+[
+{
+"count": 1,
+"name": "Erthane",
+"profile": 1
+},
+{
+"count": 1,
+"name": "Imp",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Erthane",
+"profile": 2
+},
+{
+"count": 1,
+"name": "Barlgura",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Erthane",
+"profile": 3
+},
+{
+"count": 1,
+"name": "Vrock",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Erthane",
+"profile": 4
+},
+{
+"count": 1,
+"name": "Marilith",
+"profile": null
+}
+]
+],
+"E1c": [
+[],
+[],
+[],
+[]
+],
+"E1d": [
+[],
+[],
+[],
+[]
+],
+"E2": [
+[],
+[],
+[],
+[]
+],
+"E3": [
+[
+{
+"count": 1,
+"name": "Worm",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Worm",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Worm",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Worm",
+"profile": 4
+}
+]
+],
+"E4": [
+[],
+[],
+[],
+[]
+],
+"F1": [
+[],
+[],
+[],
+[]
+],
+"F1a": [
+[],
+[],
+[],
+[]
+],
+"F2": [
+[
+{
+"count": 1,
+"name": "Eye guardian",
+"profile": 1
+},
+{
+"count": 2,
+"name": "Flying Sword",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Eye guardian",
+"profile": 2
+}
+],
+[
+{
+"count": 2,
+"name": "Eye guardian",
+"profile": 3
+}
+],
+[
+{
+"count": 3,
+"name": "Eye guardian",
+"profile": 4
+}
+]
+],
+"F2a": [
+[],
+[],
+[],
+[]
+],
+"F3": [
+[],
+[],
+[],
+[]
+],
+"F4": [
+[],
+[],
+[],
+[]
+],
+"G1": [
+[],
+[],
+[],
+[]
+],
+"G2": [
+[
+{
+"count": 1,
+"name": "Giant scorpion",
+"profile": 1
+}
+],
+[
+{
+"count": 2,
+"name": "Giant scorpion",
+"profile": 2
+}
+],
+[
+{
+"count": 3,
+"name": "Giant scorpion",
+"profile": 3
+}
+],
+[
+{
+"count": 3,
+"name": "Giant scorpion",
+"profile": 4
+}
+]
+],
+"G3": [
+[],
+[],
+[],
+[]
+],
+"G4": [
+[
+{
+"count": 1,
+"name": "Renn",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Renn",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Renn",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Renn",
+"profile": 4
+}
+]
+],
+"G5": [
+[
+{
+"count": 1,
+"name": "Llanoir",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Llanoir",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Llanoir",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Llanoir",
+"profile": 4
+}
+]
+],
+"G6": [
+[
+{
+"count": 1,
+"name": "Sundew",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Sundew",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Sundew",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Sundew",
+"profile": 4
+}
+]
+],
+"G7": [
+[],
+[],
+[],
+[]
+],
+"G8": [
+[
+{
+"count": 1,
+"name": "Aerthun",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Aerthun",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Aerthun",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Aerthun",
+"profile": 4
+}
+]
+],
+"G9": [
+[
+{
+"count": 2,
+"name": "Fire Snake",
+"profile": null
+}
+],
+[
+{
+"count": 2,
+"name": "Salamander",
+"profile": null
+}
+],
+[
+{
+"count": 3,
+"name": "Salamander",
+"profile": null
+}
+],
+[]
+],
+"G10": [
+[],
+[],
+[],
+[]
+],
+"G11": [
+[],
+[],
+[],
+[]
+],
+"G12": [
+[],
+[],
+[],
+[]
+],
+"G13": [
+[],
+[],
+[],
+[]
+],
+"G14": [
+[
+{
+"count": 4,
+"name": "Zombie",
+"profile": null
+},
+{
+"count": 1,
+"name": "Wight",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Wight",
+"profile": null
+}
+],
+[
+{
+"count": 8,
+"name": "Wight",
+"profile": null
+}
+],
+[
+{
+"count": 12,
+"name": "Wight",
+"profile": null
+}
+]
+],
+"G15": [
+[
+{
+"count": 2,
+"name": "Specter",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Specter",
+"profile": null
+}
+],
+[
+{
+"count": 4,
+"name": "Wraith",
+"profile": null
+}
+],
+[
+{
+"count": 6,
+"name": "Wraith",
+"profile": null
+}
+]
+],
+"G16": [
+[],
+[],
+[],
+[]
+],
+"G17": [
+[
+{
+"count": 1,
+"name": "Bone knight",
+"profile": 1
+},
+{
+"count": 1,
+"name": "Specter",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Bone knight",
+"profile": 2
+},
+{
+"count": 2,
+"name": "Specter",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Bone knight",
+"profile": 3
+},
+{
+"count": 2,
+"name": "Wraith",
+"profile": null
+}
+],
+[
+{
+"count": 1,
+"name": "Bone knight",
+"profile": 4
+},
+{
+"count": 3,
+"name": "Wraith",
+"profile": null
+}
+]
+],
+"G18": [
+[
+{
+"count": 1,
+"name": "Mimic",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Mimic",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Mimic",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Mimic",
+"profile": 4
+}
+]
+],
+"G19": [
+[],
+[],
+[],
+[]
+],
+"G20": [
+[
+{
+"count": 1,
+"name": "Crypt guardian",
+"profile": 1
+}
+],
+[
+{
+"count": 2,
+"name": "Crypt guardian",
+"profile": 2
+}
+],
+[
+{
+"count": 3,
+"name": "Crypt guardian",
+"profile": 3
+}
+],
+[
+{
+"count": 3,
+"name": "Crypt guardian",
+"profile": 4
+}
+]
+],
+"G21": [
+[],
+[],
+[],
+[]
+],
+"G22": [
+[
+{
+"count": 1,
+"name": "Im-Ravin",
+"profile": 1
+}
+],
+[
+{
+"count": 1,
+"name": "Im-Ravin",
+"profile": 2
+}
+],
+[
+{
+"count": 1,
+"name": "Im-Ravin",
+"profile": 3
+}
+],
+[
+{
+"count": 1,
+"name": "Im-Ravin",
+"profile": 4
+}
+]
+]
+}

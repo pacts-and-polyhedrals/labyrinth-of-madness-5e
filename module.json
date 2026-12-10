@@ -1,0 +1,14 @@
+{
+  "id": "labyrinth-of-madness-5e",
+  "title": "Labyrinth of Madness (5e Adaptive Companion)",
+  "description": "<p>A private-table, self-building fifth-edition conversion of the 1995 adventure Labyrinth of Madness, for groups who own the original. Three boards (the Entry, the Middle Reaches, the Depths) lay themselves as the doors open: every room is a fixed cluster with its connectors, the passages between rooms twist and fold with the maze, and each board grows a ring each time three more fixed tiles are placed. Rooms appear with their creatures for the chosen tier and a private card for the DM linked to the room's journal entry; sigils, keys, gates, Alert, hunters and travel between boards are tracked for you. Requires the original adventure for room descriptions and maps.</p>",
+  "version": "1.0.0",
+  "authors": [{ "name": "Asmo, Pacts & Polyhedrals (Ben Vale)", "url": "https://www.patreon.com/pactsandpolyhedrals" }],
+  "compatibility": { "minimum": "14", "verified": "14.364" },
+  "relationships": { "systems": [{ "id": "dnd5e", "type": "system", "compatibility": { "minimum": "4.0.0" } }] },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/labyrinth.css"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "socket": true,
+  "flags": { "canUpload": false }
+}

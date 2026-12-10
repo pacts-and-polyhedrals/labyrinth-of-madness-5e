@@ -1,0 +1,71 @@
+/* Labyrinth of Oblivion's End — chat cards, journals and the Storyteller's panel */
+:root { --loe-green: #3f8a35; --loe-red: #a32020; --loe-ink: #1d1a16; --loe-paper: #f4efe3; --loe-gold: #c9a227; }
+
+/* chat cards */
+.loe-card { border: 1px solid #0006; border-radius: 6px; overflow: hidden; background: var(--loe-paper); color: var(--loe-ink); font-size: 13px; }
+.loe-card > header { background: var(--loe-ink); color: #f1e7c8; padding: 4px 8px; font-family: "Modesto Condensed", "Signika", serif; font-size: 15px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.loe-card > :not(header) { margin-left: 8px; margin-right: 8px; }
+.loe-card h4 { margin: 8px 8px 2px; border-bottom: 1px solid #0003; font-size: 13px; }
+.loe-card p, .loe-card ul { margin-top: 4px; margin-bottom: 4px; }
+.loe-private { font-size: 10px; text-transform: uppercase; letter-spacing: .06em; background: var(--loe-red); color: #fff; border-radius: 3px; padding: 1px 5px; }
+.loe-gm > header, .loe-keystone > header, .loe-roamer > header, .loe-scene > header, .loe-room > header { border-left: 5px solid var(--loe-red); }
+.loe-keystone > header { background: #2d2440; }
+.loe-roamer > header { background: #4a1c1c; }
+.loe-room > header, .loe-scene > header { background: #24331f; }
+.loe-public > header { border-left: 5px solid var(--loe-green); }
+.loe-law > header { background: var(--loe-green); }
+.loe-law .loe-law, .loe-card .loe-law { border: 2px solid var(--loe-green); border-radius: 6px; padding: 4px 8px; background: #eef6ea; font-size: 14px; }
+.loe-handout > header { background: #5b4a22; }
+.loe-handout img { max-width: 100%; border: none; }
+.loe-cat { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #6b5a3a; }
+.loe-notes { padding-left: 18px; color: #3a2d1a; }
+.loe-link { font-size: 12px; }
+.loe-row { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 8px; }
+.loe-btn { flex: 1 1 auto; width: auto; min-width: 0; line-height: 22px; font-size: 12px; padding: 0 6px; border-radius: 4px; background: #e7dcc2; border: 1px solid #8a7a58; color: var(--loe-ink); cursor: pointer; }
+.loe-btn:hover { background: #f3e6c6; box-shadow: 0 0 4px var(--loe-gold); }
+.loe-btn.primary { background: var(--loe-green); color: #fff; border-color: #234d1e; }
+.loe-btn.danger { background: #f2d6d6; border-color: var(--loe-red); }
+.loe-card .small, .loe-panel small { font-size: 11px; opacity: .8; }
+
+/* journals (the book) */
+.loe-journal { font-family: "Signika", sans-serif; line-height: 1.45; }
+.loe-journal h2, .loe-journal h3 { font-family: "Modesto Condensed", serif; color: #2d4a27; border-bottom: 1px solid #2d4a2755; }
+.loe-journal .readaloud { background: #efe8d6; border-left: 4px solid var(--loe-green); padding: 6px 10px; font-style: italic; margin: 8px 0; }
+.loe-journal .sidebar { background: #e9f0e4; border: 1px solid #9bb98f; border-radius: 6px; padding: 6px 10px; margin: 8px 0; }
+.loe-journal .darker { background: #2a2128; color: #eee; border-radius: 6px; padding: 6px 10px; margin: 8px 0; }
+.loe-journal .darker a { color: #f0c8e8; }
+.loe-journal .secret { background: #f6e5e5; border-left: 4px solid var(--loe-red); padding: 6px 10px; }
+.loe-journal .glance { background: #f2ecdc; border: 1px solid #c8b68a; padding: 6px 10px; border-radius: 6px; }
+.loe-journal .stat { background: #fbf6ea; border: 2px solid #6b5a3a; border-radius: 6px; padding: 6px 10px; margin: 8px 0; }
+.loe-journal table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.loe-journal th { background: #2d4a27; color: #fff; text-align: left; padding: 3px 6px; }
+.loe-journal td { border-bottom: 1px solid #0002; padding: 3px 6px; vertical-align: top; }
+.loe-journal img { max-width: 100%; border: none; }
+.loe-journal .handout { background: #f7f1df; border: 2px dashed #8a7a58; padding: 10px; border-radius: 6px; }
+
+/* the Storyteller's panel */
+.loe-panel .window-content { padding: 8px; overflow-y: auto; }
+.loe-panel h3 { margin: 10px 0 4px; border-bottom: 1px solid #0003; font-size: 14px; }
+.loe-panel .loe-row { margin: 4px 0; }
+.loe-status { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; font-size: 12px; }
+.loe-status > div { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.loe-status span { opacity: .7; min-width: 64px; }
+.loe-status .loe-btn { flex: 0 0 22px; padding: 0; }
+.loe-mini { display: grid; gap: 2px; margin: 8px auto; max-width: 300px; aspect-ratio: 1; }
+.loe-mini > div { position: relative; background: #111; border-radius: 2px; font-size: 9px; color: #fff; display: flex; align-items: center; justify-content: center; }
+.loe-mini > div i { position: absolute; top: 1px; right: 2px; font-style: normal; font-size: 7px; opacity: .7; }
+.loe-mini .cat-lesser { background: #6a5a3c; } .loe-mini .cat-trap { background: #8a3a2a; } .loe-mini .cat-vault { background: #8a7420; }
+.loe-mini .cat-puzzle { background: #3c4f8a; } .loe-mini .cat-river { background: #2a5a7a; } .loe-mini .cat-keystone { background: #5a3a7a; }
+.loe-mini .cat-sanctum { background: #7a2a5a; } .loe-mini .cat-hub { background: #3f8a35; }
+.loe-mini .fixed { outline: 2px solid var(--loe-gold); }
+.loe-mini .keystone { box-shadow: inset 0 0 0 2px #d7b8ff; }
+.loe-mini .pending { animation: loe-pulse 1.2s infinite; }
+.loe-mini .anchored::after { content: "⚓"; position: absolute; bottom: 0; left: 2px; font-size: 8px; }
+@keyframes loe-pulse { 50% { filter: brightness(1.7); } }
+.loe-handouts .loe-btn { flex: 1 1 45%; }
+
+/* 5e roll requests */
+.loe-card.loe-request header { background: #3a2a14; }
+.loe-card .loe-roll { background: #2d4a27; color: #fff; border: 1px solid #1d3018; }
+.loe-card .loe-roll:disabled { opacity: 0.55; }
+.loe-card .loe-result p { margin: 2px 0; }
